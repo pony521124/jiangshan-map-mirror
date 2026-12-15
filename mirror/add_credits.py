@@ -136,8 +136,13 @@ def atlas_extra(s):
           <span class="more-link-text"><span class="more-link-title">关于与致谢</span><span class="more-link-sub">开源项目、作者与数据来源</span></span>
         </button>
 '''
+    choose_item = '''        <a id="lnk-more-choose" class="more-pop-link" role="menuitem" href="/welcome.html">
+          <svg class="btn-svg" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M2.2 4.2 6 2.8l4 1.4 3.8-1.4v9L10 13.2 6 11.8l-3.8 1.4z" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round"/><path d="M6 2.8v9M10 4.2v9" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+          <span class="more-link-text"><span class="more-link-title">切换地图</span><span class="more-link-sub">世界时序 / 中国历史地图</span></span>
+        </a>
+'''
     if anchor in s:
-        s = s.replace(anchor, item + anchor, 1)
+        s = s.replace(anchor, choose_item + item + anchor, 1)
     return s
 
 add(atlas, ATLAS_DIALOG, atlas_extra)
@@ -154,6 +159,9 @@ def world_extra(s):
     repl = '<a id="friday-link" href="/" hidden>← Friday</a>' + btn.replace('id="lm-more-btn"', 'id="lm-more-btn"') + '</nav>'
     if marker in s:
         s = s.replace(marker, repl, 1)
+    navlink = '<a href="/welcome.html" title="回到地图选择页">选地图</a>'
+    if '<a href="/welcome.html"' not in s:
+        s = s.replace('<a id="china-link"', navlink + '<a id="china-link"', 1)
     # clicking the more button opens credits dialog
     script = """<script>(function(){var b=document.getElementById('lm-more-btn');var d=document.getElementById('lm-credits-dialog');if(b&&d){b.addEventListener('click',function(){(d.open?d.close():d.showModal());});}}())</script>"""
     s = s.replace('</body>', script + '</body>', 1)

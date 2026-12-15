@@ -15,4 +15,6 @@
    - 去掉外部字体 CDN 依赖。
 2. `mirror/add_credits.py`：在页面“…”菜单增加“关于与致谢”面板与页面角落的来源小标，列明原作者、协议、数据来源与我们的改动；隐藏失效的反馈入口。
 
+`mirror/add_credits.py` 同时把…菜单的“切换地图”指向 `/welcome.html`（选择页源码在私有仓库 `lingyuemax-portal` 的 `login/gate/welcome.html`）。
+
 `mirror/` 之外的文件保持上游 v1.7.0 原样。原项目的 LICENSE、README 与署名随仓库保留。
