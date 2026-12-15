@@ -1,3 +1,5 @@
+> **说明（pony521124 的公开 Fork）**：本仓库是第三方开源项目《江山时序》（[DeanChensj/jiangshan-map](https://github.com/DeanChensj/jiangshan-map)，GPL-3.0）的**公开 Fork**，用于家庭非官方镜像。这是一个**公开的开源项目副本，不是私人项目**；只包含开源地图代码和 `mirror/` 下的家庭镜像裁剪脚本，不含任何私人信息。`main` 分支对应中国版（v1.7.0），`world-mirror` 分支对应基于 [Geeprox/jiangshan-map](https://github.com/Geeprox/jiangshan-map) 的世界版。
+
 <div align="center">
 
 # Chronicles of the Realm · 江山时序
