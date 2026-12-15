@@ -7,6 +7,7 @@ STAMP = time.strftime('%Y%m%dT%H%M%Z')
 
 COMMON_CSS = """
 <style id="lm-credits-style">
+#lnk-more-contact{display:none!important}
 .lm-credit-chip{position:fixed;left:10px;bottom:8px;z-index:30;font:11px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:#7a6a4a;background:rgba(255,251,238,.82);border:1px solid rgba(190,170,120,.4);border-radius:999px;padding:3px 10px;text-decoration:none;opacity:.72;backdrop-filter:blur(4px)}
 .lm-credit-chip:hover{opacity:1}
 #lm-credits-dialog{border:0;border-radius:22px;padding:0;max-width:min(92vw,680px);width:680px;background:#fffdf7;color:#33270f;box-shadow:0 30px 90px rgba(60,40,0,.28)}
